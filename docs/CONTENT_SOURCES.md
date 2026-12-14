@@ -22,6 +22,15 @@ The following account or personal information must not be copied into the public
 
 The previous site supplied the existing portrait, GitHub URL, LinkedIn URL, email address, and historical context. Its residential address and telephone number were intentionally excluded from the redesign.
 
+## Platform projects
+
+- Scope: the repositories listed in `bwinkeler-infra/scripts/repos.json`, which are the applications and shared services of the bwinkeler.com platform.
+- Sources: each repository's README, service manifest, and architecture decision records, plus `docs/inventory.md` in `bwinkeler-infra` for hosting and status.
+- Last reviewed: 2026-12-14
+- Public repositories link to their source and to the live application when it is open to visitors.
+- Private repositories (family genealogy, household finances, and the infrastructure) have no repository link. Their entries describe the design only, without personal data, financial data, credentials, host details, or other operational specifics.
+- The family and finances applications are not linked as live demos: the first handles genealogy data and the second is restricted by Cloudflare Access.
+
 ## Review policy
 
 Before publication:
