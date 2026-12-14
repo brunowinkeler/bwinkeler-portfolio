@@ -8,6 +8,16 @@ tags:
   - JavaScript
   - JWT
   - Privacy
+demoUrl: "https://family.bwinkeler.com"
+cover: "./fan-chart.webp"
+coverAlt: "Fan chart of eight generations of ancestry drawn as colored rings by region of origin, with a legend of regions and counts on the right."
+screenshots:
+  - image: "./event-map.webp"
+    alt: "Event map of the Atlantic with birthplaces in Brazil and Germany, counters for births, homes, emigration and deaths, and a time slider."
+    caption: "The event map plots births, homes, emigration and deaths over time."
+  - image: "./eras-timeline.webp"
+    alt: "Timeline of regional eras from 1800 to 1990, drawn as bars colored from the parents' region to the children's region."
+    caption: "Eras group the family by region and period."
 ---
 
 ## Overview

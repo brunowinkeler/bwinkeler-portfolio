@@ -9,11 +9,20 @@ tags:
   - PostgreSQL
   - Drizzle ORM
   - Cloudflare Access
+cover: "./overview.webp"
+coverAlt: "The Overview page of the demo dataset: net worth with monthly change, income, expenses and invested amounts, a spending-by-category chart and an accounts list."
+screenshots:
+  - image: "./budget.webp"
+    alt: "The Budget page: a safe-to-spend-today figure, category limits with progress bars and pace indicators, and a 50/30/20 check of needs, wants and savings."
+    caption: "Zero-based budgeting with category limits, pace and a 50/30/20 check."
+  - image: "./simulator.webp"
+    alt: "The Simulator page: assumptions for contributions, return, volatility and inflation, and a projection chart with pessimistic, base and optimistic scenarios."
+    caption: "The simulator projects scenarios with a Monte Carlo range."
 ---
 
 ## Overview
 
-A bilingual web app (Brazilian Portuguese and English) for tracking a household's money. It covers transactions, zero-based budgeting, reports, investments, goals, a simulator and net worth. Bank statements in common formats such as CAMT.053, MT940, CSV and PDF go through a review step before anything is saved, and an import can be undone. A privacy mode masks amounts on screen, and reports can be exported as JSON. The source repository is private and the app is restricted by Cloudflare Access, so there are no public links.
+A bilingual web app (Brazilian Portuguese and English) for tracking a household's money. It covers transactions, zero-based budgeting, reports, investments, goals, a simulator and net worth. Bank statements in common formats such as CAMT.053, MT940, CSV and PDF go through a review step before anything is saved, and an import can be undone. A privacy mode masks amounts on screen, and reports can be exported as JSON. The source repository is private and the app is restricted by Cloudflare Access, so there are no public links and the screenshots come from a local demo with fictional data.
 
 ## Engineering highlights
 

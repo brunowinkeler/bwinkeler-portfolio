@@ -9,6 +9,16 @@ tags:
   - Cloudflare Pages
 featured: true
 repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-portfolio"
+demoUrl: "https://bwinkeler.com"
+cover: "./home.webp"
+coverAlt: "The bwinkeler.com home page in the dark theme: portrait, introduction, social links and the start of the experience list."
+screenshots:
+  - image: "./projects.webp"
+    alt: "The Projects page listing case studies with dates, short descriptions and technology tags."
+    caption: "Projects: one case study per application."
+  - image: "./experience.webp"
+    alt: "The Experience page with the professional background timeline, showing roles, dates and technologies."
+    caption: "Experience: roles, dates and technologies."
 ---
 
 ## Context
@@ -31,4 +41,4 @@ The redesign keeps the delivery model deliberately simple: a static site generat
 
 ## Current status
 
-The implementation is being developed and validated on a dedicated redesign branch. The existing published site remains unchanged until the new version is reviewed and a Cloudflare Pages preview is approved.
+The redesign is live at bwinkeler.com. Cloudflare Pages builds `main` and serves the result from its CDN, and every pull request gets a preview deployment before it is merged.

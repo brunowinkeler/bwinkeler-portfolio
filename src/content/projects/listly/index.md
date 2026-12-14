@@ -11,11 +11,20 @@ tags:
   - Docker
 repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-lists"
 demoUrl: "https://lists.bwinkeler.com"
+cover: "./lists-overview.webp"
+coverAlt: "Listly overview: a form to create a list, two pinned lists and four more list tiles with task or simple badges and owner or editor roles."
+screenshots:
+  - image: "./task-list.webp"
+    alt: "A task list called Weekend trip with a blue Planning category holding an open and a completed task, each with due date, assignee and notes."
+    caption: "Task lists add color-coded categories, due dates, assignees and notes."
+  - image: "./sharing-dark.webp"
+    alt: "The dark theme showing a task above the Sharing panel, which lists one owner, two editors and a pending invitation."
+    caption: "Sharing by invitation with Owner and Editor roles, here in the dark theme."
 ---
 
 ## Overview
 
-Listly handles two kinds of lists: task lists, whose items have due dates, assignees and notes, and simple lists. Lists can be organized into categories, reordered by drag and drop, pinned, duplicated and shared by invitation with Owner or Editor roles. Changes reach every connected device over WebSockets, with automatic reconnection and a full resync, and in-app notifications cover invitations and task assignments.
+Listly handles two kinds of lists: task lists, whose items have due dates, assignees and notes, and simple lists. Lists can be organized into categories, reordered by drag and drop, pinned, duplicated and shared by invitation with Owner or Editor roles. Changes reach every connected device over WebSockets, with automatic reconnection and a full resync, and in-app notifications cover invitations and task assignments. Accounts are by invitation, so the screenshots come from a local instance with sample data.
 
 ## Engineering highlights
 

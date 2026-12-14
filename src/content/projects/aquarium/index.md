@@ -11,11 +11,20 @@ tags:
   - webOS
 repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-aquarium"
 demoUrl: "https://aquarium.bwinkeler.com"
+cover: "./tv-aquarium.webp"
+coverAlt: "The Aquarium TV screen: a turtle, an orange fish, a green fish, a pink jellyfish and other children's drawings swimming in an animated underwater scene."
+screenshots:
+  - image: "./phone-capture.webp"
+    alt: "The phone app asking to adjust the corners of the sheet, with a photographed fish drawing on paper and four draggable corner handles."
+    caption: "On the phone: photograph the paper and adjust its corners."
+  - image: "./phone-preview.webp"
+    alt: "The phone preview of the extracted fish drawing swimming in the aquarium, with options for kind and size and a Send to the TV button."
+    caption: "Preview the extracted creature, pick its kind and size, then send it to the TV."
 ---
 
 ## Overview
 
-The TV opens an anonymous aquarium and shows a join code and a QR code. A child draws a sea creature on paper, the phone app photographs it, and once the preview is confirmed the creature is sent to the TV, where it swims with the others. Free paper and printable templates both work, and the interface is available in Portuguese and English.
+The TV opens an anonymous aquarium and shows a join code and a QR code. A child draws a sea creature on paper, the phone app photographs it, and once the preview is confirmed the creature is sent to the TV, where it swims with the others. Free paper and printable templates both work, and the interface is available in Portuguese and English. The screenshots come from a local run, so the TV join code stays private.
 
 ## Engineering highlights
 

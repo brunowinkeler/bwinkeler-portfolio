@@ -63,6 +63,21 @@ Reference images in Markdown with a relative path:
 
 Astro optimizes local images during the static build. Every meaningful image must have useful alternative text. Decorative images should use an empty alternative.
 
+### Project screenshots
+
+Keep screenshots beside the project's `index.md`. Use `cover` for the hero image and `screenshots` for the additional ones. Each screenshot requires alternative text and may have a visible caption:
+
+```yaml
+cover: "./overview.webp"
+coverAlt: "Concise description of what the screenshot shows"
+screenshots:
+  - image: "./settings.webp"
+    alt: "Concise description of what the screenshot shows"
+    caption: "Optional caption"
+```
+
+Use `demoUrl` for the live site and `repositoryUrl` for the source; both are shown under the project title. Capture screenshots at 1280×720 or larger, show only public or fictional data, and export them as WebP no wider than 1920 pixels.
+
 ## Deployment
 
 This is a statically generated site. Cloudflare Pages runs the build and serves

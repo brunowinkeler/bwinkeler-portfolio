@@ -43,6 +43,15 @@ const projects = defineCollection({
                 demoUrl: z.url().optional(),
                 cover: image().optional(),
                 coverAlt: z.string().trim().min(1).optional(),
+                screenshots: z
+                    .array(
+                        z.object({
+                            image: image(),
+                            alt: z.string().trim().min(1),
+                            caption: z.string().trim().min(1).optional(),
+                        }),
+                    )
+                    .default([]),
             })
             .refine((entry) => !entry.cover || entry.coverAlt, {
                 message: "coverAlt is required when cover is set",
