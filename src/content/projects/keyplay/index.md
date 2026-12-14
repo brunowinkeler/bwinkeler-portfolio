@@ -11,6 +11,15 @@ tags:
   - Cloudflare Pages
 repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-keyplay"
 demoUrl: "https://play.bwinkeler.com"
+cover: "./play-rainbow.webp"
+coverAlt: "KeyPlay in the Rainbow theme: large colorful letters and digits, emoji stars and balloons, and two pink trails painted on a deep violet stage."
+screenshots:
+  - image: "./parent-setup.webp"
+    alt: "KeyPlay parent screen with a Start playing button, three themes (Rainbow, Space and Ocean), sound controls and the exit instructions."
+    caption: "The parent screen: pick a theme and the sound, then start the session."
+  - image: "./play-ocean.webp"
+    alt: "KeyPlay in the Ocean theme: teal and blue letters, waves, a shell and bubbles with a green trail on a deep teal stage."
+    caption: "The Ocean theme swaps the colors and the emoji."
 ---
 
 ## Overview

@@ -9,6 +9,15 @@ tags:
   - Dear ImGui
   - GoogleTest
 repositoryUrl: "https://github.com/brunowinkeler/cpp-physics-simulation"
+cover: "../physics-lab/ballistics.webp"
+coverAlt: "The ballistics simulation running in the browser: a parabolic trajectory with apex and range markers above the ground line, and launch parameters on the right."
+screenshots:
+  - image: "../physics-lab/double-pendulum.webp"
+    alt: "The double pendulum simulation running in the browser, with colored trails on the canvas and the control panel on the right."
+    caption: "The same C++ core running in the browser as WebAssembly, in Physics Lab."
+  - image: "../physics-lab/gas-brownian.webp"
+    alt: "The gas and Brownian motion simulation running in the browser, with a particle bath and a pink tracer trail."
+    caption: "The Brownian motion module, again through the web build."
 ---
 
 ## Overview
@@ -18,6 +27,8 @@ A set of native desktop simulations written for learning and experimentation. Ea
 - **Ballistics** with Runge-Kutta 4 and symplectic Euler integrators, launch states, history and trajectory recording.
 - **Pendulums**, simple and double, with several integration methods, energy and phase-space plots and trail recording.
 - **Gas and Brownian motion**, a 2D bath of particles with an optional tracer, elastic wall and particle collisions and a uniform grid for collision detection.
+
+The screenshots show this same code running in the browser through WebAssembly in [Physics Lab](/projects/physics-lab/). The native applications draw their panels with Dear ImGui instead of HTML controls.
 
 ## Engineering highlights
 

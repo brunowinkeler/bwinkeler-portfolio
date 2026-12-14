@@ -11,11 +11,20 @@ tags:
   - Vite
 repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-music-practice"
 demoUrl: "https://practice.bwinkeler.com"
+cover: "./session.webp"
+coverAlt: "A running practice session: a 20:52 total timer, the current activity timer, a metronome at 80 BPM with the downbeat lit, and the activity instructions."
+screenshots:
+  - image: "./today.webp"
+    alt: "The Today screen with progress bars for weekly minutes and practice days, a Start button for the last routine and the note from the last session."
+    caption: "Today: progress toward the weekly goal and the next routine."
+  - image: "./progress.webp"
+    alt: "The Progress page for one week: totals for minutes, days, sessions and streak, a bar chart of minutes per day and a table with the same figures."
+    caption: "Progress: minutes per day, practice days and streak, with a data table for the chart."
 ---
 
 ## Overview
 
-Musicians build activities and ordered routines, run timed sessions with pause and resume, step navigation and notes, then review their history and progress. A metronome offers tap tempo, several meters and visual beat cues, and a chord reference shows spellings and piano or guitar voicings offline. The interface is in Brazilian Portuguese by default, with English also available.
+Musicians build activities and ordered routines, run timed sessions with pause and resume, step navigation and notes, then review their history and progress. A metronome offers tap tempo, several meters and visual beat cues, and a chord reference shows spellings and piano or guitar voicings offline. The interface is in Brazilian Portuguese by default, with English also available. The screenshots use fictional practice data.
 
 ## Engineering highlights
 

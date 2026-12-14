@@ -9,6 +9,8 @@ tags:
   - Cloudflare
   - Bash
   - GitHub Actions
+cover: "./architecture.webp"
+coverAlt: "Architecture diagram: visitors reach Cloudflare, which serves the Pages and Workers apps directly and routes Listly and Household Finances through a shared Caddy proxy on a VPS to one PostgreSQL instance with encrypted off-host backups."
 ---
 
 ## Overview

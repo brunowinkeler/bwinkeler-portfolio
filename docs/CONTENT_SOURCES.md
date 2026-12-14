@@ -29,7 +29,8 @@ The previous site supplied the existing portrait, GitHub URL, LinkedIn URL, emai
 - Last reviewed: 2026-12-14
 - Public repositories link to their source and to the live application when it is open to visitors.
 - Private repositories (family genealogy, household finances, and the infrastructure) have no repository link. Their entries describe the design only, without personal data, financial data, credentials, host details, or other operational specifics.
-- The family and finances applications are not linked as live demos: the first handles genealogy data and the second is restricted by Cloudflare Access.
+- The finances application is not linked because Cloudflare Access restricts it. The family site is linked because its public view is open, and only its aggregated views (fan chart, event map, and eras) are used as screenshots, never person profiles or the document list.
+- Screenshots come from the live sites where they are open to visitors. For restricted or stateful applications (Listly, Finances, Practice Companion, and the Aquarium TV, whose join code is a credential), they come from local runs with fictional sample data. The infrastructure image is a diagram drawn for this page.
 
 ## Review policy
 
